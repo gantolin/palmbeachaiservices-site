@@ -22,7 +22,7 @@ export const SITE = {
 
   phone: '(561) 365-8443',
   phoneE164: '+15613658443',
-  email: 'Gene@Palmbeachaiservices.com',
+  email: 'gene@westpalmbeachseo.com',
 
   // Public office address (Gene chose to publish it 2026-09-27 so the business can rank on Google Maps).
   // Must match the Google Business Profile character for character.
